@@ -37,11 +37,10 @@
 <p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=python,java,kotlin,php,html,css,js&perline=8" alt="Lenguajes"><br>
-    <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb&perline=8" alt="Bases de datos"><br>
+    <img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb&perline=8" alt="Bases de datos"><br>
     <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,ubuntu,apache&perline=8" alt="Herramientas y sistemas">
   </a>
   <br>
-  <img src="https://img.shields.io/badge/Composer-885630?logo=composer&logoColor=white" alt="Composer">
   <img src="https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white" alt="Ollama">
   <img src="https://img.shields.io/badge/Tailscale-242424?logo=tailscale&logoColor=white" alt="Tailscale">
 </p>
