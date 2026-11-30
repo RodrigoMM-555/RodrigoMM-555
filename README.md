@@ -36,7 +36,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,java,kotlin,php,html,css,js&perline=8" alt="Lenguajes"><br>
+    <img src="https://skillicons.dev/icons?i=python,kotlin,php,html,css,js&perline=8" alt="Lenguajes"><br>
     <img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb&perline=8" alt="Bases de datos"><br>
     <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,ubuntu,apache&perline=8" alt="Herramientas y sistemas">
   </a>
