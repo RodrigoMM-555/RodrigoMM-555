@@ -1,86 +1,60 @@
-<img src="./imagenes/Banner.png" atl="Banner">  
+<img src="./imagenes/Banner.png" alt="Banner de Rodrigo Menéndez Molina">
 
----
+<h1 align="center">Rodrigo Menéndez Molina</h1>
+<p align="center">Estudiante de 2.º de DAM en CEAC FP Valencia · Desarrollo web y multiplataforma</p>
 
-<h1 align=center>  RodrigoMM-555 · Rodrigo Menéndez Molina  </h1>
-<div align=center>
-  <p>🎓 Estudiante del <b>Grado Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)</b> en <b>CEACFP Valencia</b>. 🎓</p>  
-</div>
-
----
-
-## Tecnologías que manejo
-
-<h3>💻 Lenguajes de programación</h3>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=for-the-badge" height="85">
-  <img src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white&style=for-the-badge" height="85">
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white&style=for-the-badge" height="85">
-  <img src="https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white&style=for-the-badge" height="85">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=for-the-badge" height="85">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white&style=for-the-badge" height="85">
-</div>
-
-<h3>🗄️ Bases de datos</h3>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white&style=for-the-badge" height="85">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white&style=for-the-badge" height="85px">
-  <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white&style=for-the-badge" height="85">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white&style=for-the-badge" height="85">
-</div>
-
-<h3>🛠️ Herramientas y desarrollo</h3>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=for-the-badge" height="85">
-  <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=for-the-badge" height="85">
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?logo=visualstudiocode&logoColor=white&style=for-the-badge" height="85">
-  <img src="https://img.shields.io/badge/Composer-885630?logo=composer&logoColor=white&style=for-the-badge" height="85">
-</div>
-
-<h3>🐧 Sistemas operativos y servidores</h3>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white&style=for-the-badge" height="85">
-  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge" height="85">
-  <img src="https://img.shields.io/badge/Apache-D22128?logo=apache&logoColor=white&style=for-the-badge" height="85">
-</div>
-
-<h3>🤖 Inteligencia artificial</h3>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white&style=for-the-badge" height="85">
-</div>
-
----
-
-## 📫 Contacto
-
-📍 Valencia, España
-
-✉️ Correo electronico menendez.rodrigo555@gmail.com 
-
-📞 Telefono +34 684011383
-
-#️⃣ RodrigoMM-555 [https://github.com/tuusuario](https://github.com/RodrigoMM-555)  
-
-🔗 Linkedin [https://www.linkedin.com/feed/](https://www.linkedin.com/in/rodrigo-men%C3%A9ndez-molina-ba310a3a0/)
-
-📃 Curriculum https://rodrigomm-555.github.io/Curriculum/
-
-💼 *Portafolio (Desactualizado)* https://rodrigomm-555.github.io/Portafolio/
-
----
-
-## 📊Estadísticas de GitHub
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RodrigoMM-555&theme=tokyonight" height="150"/>
+  <a href="https://www.linkedin.com/in/rodrigo-men%C3%A9ndez-molina-ba310a3a0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://rodrigomm-555.github.io/Curriculum/"><img src="https://img.shields.io/badge/Currículum-0F4C5C?logo=readthedocs&logoColor=white&style=for-the-badge" alt="Currículum"></a>
+  <a href="mailto:menendez.rodrigo555@gmail.com"><img src="https://img.shields.io/badge/Email-7B1E3A?logo=gmail&logoColor=white&style=for-the-badge" alt="Email"></a>
 </p>
 
 ---
 
-🛠️ _Perfil en progreso_
+## 👋 Sobre mí
 
-⭐ _Gracias por visitar mi perfil._
+- 🎓 Estudio el **Grado Superior en Desarrollo de Aplicaciones Multiplataforma** en CEAC FP Valencia.
+- 🔐 Quiero orientar mi carrera hacia la **enseñanza** y el desarrollo de **software libre**.
+- 🌍 Inglés **B2**.
+- 🌍 Valenciano **C1**.
+- 📍 Valencia, España.
+
+---
+
+## 🚀 Proyectos destacados
+
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| [**Proyecto Ingeriar**](https://github.com/RodrigoMM-555/REPO) | Plataforma web de gestión para un grupo scout: login con roles, contraseñas hasheadas, subida y descarga de documentación validada, asistencia, calendario y módulos de secretaría, tesorería e intendencia. | PHP · MySQL · HTML · CSS |
+| [**GlyphCraft**](https://github.com/RodrigoMM-555/GlyphCraft) | Proyecto de Desarrollo de Interfaces. DESCRIPCIÓN EN UNA LÍNEA. | LENGUAJE |
+
+> 📌 Puedes ver más en mis repositorios fijados.
+
+---
+
+## 🛠️ Tecnologías
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,java,kotlin,php,html,css,js&perline=8" alt="Lenguajes"><br>
+    <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb&perline=8" alt="Bases de datos"><br>
+    <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,ubuntu,apache&perline=8" alt="Herramientas y sistemas">
+  </a>
+  <br>
+  <img src="https://img.shields.io/badge/Composer-885630?logo=composer&logoColor=white" alt="Composer">
+  <img src="https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white" alt="Ollama">
+  <img src="https://img.shields.io/badge/Tailscale-242424?logo=tailscale&logoColor=white" alt="Tailscale">
+</p>
+
+---
+
+## 📊 Estadísticas
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RodrigoMM-555&theme=tokyonight" height="150" alt="Estadísticas de GitHub">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RodrigoMM-555&theme=tokyonight" height="150" alt="Repositorios por lenguaje">
+</p>
+
+---
+
+<p align="center">⭐ Gracias por visitar mi perfil</p>
