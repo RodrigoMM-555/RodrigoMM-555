@@ -14,9 +14,9 @@
 ## 👋 Sobre mí
 
 - 🎓 Estudio el **Grado Superior en Desarrollo de Aplicaciones Multiplataforma** en CEAC FP Valencia.
-- 🔐 Quiero orientar mi carrera hacia la **enseñanza** y el desarrollo de **software libre**.
-- 🌍 Inglés **B2**.
-- 🌍 Valenciano **C1**.
+- 🔭 Ahora mismo: Proyecto Ingeriar
+- 🎯 Quiero orientar mi carrera hacia la **enseñanza** y el desarrollo de **software libre**.
+- 🌍 Inglés **B2** · Valenciano **C1**.
 - 📍 Valencia, España.
 
 ---
